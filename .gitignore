@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Saídas geradas pelo pipeline (reprodutíveis com processar_lotofacil_todos_uf.py)
+Lotofácil_todos_UF_tratada.xlsx
+locais_reconciliados.csv
+scratch_*
+
+# Arquivos temporários do Excel
+~$*
