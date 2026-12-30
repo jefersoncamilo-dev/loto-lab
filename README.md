@@ -19,6 +19,7 @@ sem alterações, para auditoria.
 | `CHANGELOG.md` | Histórico de versões. |
 | `CONTRIBUTING.md` | Guia de contribuição. |
 | `CODE_OF_CONDUCT.md` | Código de conduta. |
+| `SECURITY.md` | Política de segurança e como relatar vulnerabilidades. |
 | `entrada/Lotofácil_todos_UF.xlsx` | Cópia da planilha de origem. O script nunca grava nela. |
 | `Lotofácil_todos_UF_tratada.xlsx` | Planilha de saída. |
 | `locais_reconciliados.csv` | Locais reconciliados: UTF-8 com BOM, separador `;`, decimal `,`. |

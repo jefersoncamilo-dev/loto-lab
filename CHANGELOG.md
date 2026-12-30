@@ -7,6 +7,12 @@ usa [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não lançado]
 
+### Adicionado
+- `SECURITY.md` com a política de segurança: versões com suporte, escopo e
+  riscos do projeto, e relato de vulnerabilidades por pedido de canal privado em
+  issue, sem e-mail público e sem detalhes técnicos na issue.
+- README: `SECURITY.md` na tabela de arquivos.
+
 ## [1.0.4] - 2026-12-30
 
 ### Adicionado
