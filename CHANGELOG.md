@@ -7,6 +7,12 @@ usa [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não lançado]
 
+### Adicionado
+- `CODE_OF_CONDUCT.md`, adaptado do Contributor Covenant 2.1, com denúncias só por
+  canais do GitHub (sem e-mail público).
+- README: `CODE_OF_CONDUCT.md` na tabela de arquivos.
+- CONTRIBUTING: referência ao Código de Conduta.
+
 ## [1.0.3] - 2026-12-30
 
 ### Adicionado

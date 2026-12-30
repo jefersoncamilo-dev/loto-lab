@@ -3,6 +3,8 @@
 Obrigado pelo interesse no **loto-lab**. Este guia explica como preparar o ambiente,
 quais regras do pipeline não podem ser quebradas e como enviar uma mudança.
 
+Ao participar, você concorda em seguir o [Código de Conduta](CODE_OF_CONDUCT.md).
+
 ## Formas de contribuir
 
 - **Relatar um problema:** abra uma
