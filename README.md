@@ -17,6 +17,7 @@ sem alterações, para auditoria.
 | `.github/workflows/tests.yml` | Integração contínua (GitHub Actions). |
 | `LICENSE` | Licença MIT. |
 | `CHANGELOG.md` | Histórico de versões. |
+| `CONTRIBUTING.md` | Guia de contribuição. |
 | `entrada/Lotofácil_todos_UF.xlsx` | Cópia da planilha de origem. O script nunca grava nela. |
 | `Lotofácil_todos_UF_tratada.xlsx` | Planilha de saída. |
 | `locais_reconciliados.csv` | Locais reconciliados: UTF-8 com BOM, separador `;`, decimal `,`. |

@@ -7,6 +7,12 @@ usa [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não lançado]
 
+### Adicionado
+- `CONTRIBUTING.md` com o guia de contribuição: preparação do ambiente,
+  regras do pipeline que não podem ser quebradas, testes, estilo, pull requests
+  e versionamento.
+- README: `CONTRIBUTING.md` na tabela de arquivos.
+
 ## [1.0.2] - 2026-12-30
 
 ### Adicionado
