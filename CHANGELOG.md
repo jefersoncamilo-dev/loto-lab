@@ -7,11 +7,15 @@ usa [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não lançado]
 
+## [1.0.4] - 2026-12-30
+
 ### Adicionado
 - `CODE_OF_CONDUCT.md`, adaptado do Contributor Covenant 2.1, com denúncias só por
   canais do GitHub (sem e-mail público).
 - README: `CODE_OF_CONDUCT.md` na tabela de arquivos.
 - CONTRIBUTING: referência ao Código de Conduta.
+
+Nenhuma mudança no script, nos testes, nos métodos ou nos números.
 
 ## [1.0.3] - 2026-12-30
 
@@ -85,7 +89,8 @@ sobrescrito.
   - concursos 50 e 52: `R$1.500.000,0000` passa a R$ 1.500.000,00;
   - concurso 97: `R$1.300.00,00` passa a R$ 1.300.000,00.
 
-[Não lançado]: https://github.com/jefersoncamilo-dev/loto-lab/compare/v1.0.3...HEAD
+[Não lançado]: https://github.com/jefersoncamilo-dev/loto-lab/compare/v1.0.4...HEAD
+[1.0.4]: https://github.com/jefersoncamilo-dev/loto-lab/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/jefersoncamilo-dev/loto-lab/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/jefersoncamilo-dev/loto-lab/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/jefersoncamilo-dev/loto-lab/compare/v1.0.0...v1.0.1
