@@ -11,3 +11,6 @@ scratch_*
 
 # Arquivos temporários do Excel
 ~$*
+
+# Saída do pipeline no CI
+saida/

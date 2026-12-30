@@ -1,5 +1,7 @@
 # Lotofácil por UF: tratativa e reconciliação auditável
 
+[![Testes](https://github.com/jefersoncamilo-dev/loto-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/jefersoncamilo-dev/loto-lab/actions/workflows/tests.yml)
+
 Pipeline em Python que padroniza a planilha `Lotofácil_todos_UF.xlsx` e reconcilia os
 ganhadores de 15 acertos por local e por UF. A aba original `LOTOFÁCIL` é preservada
 sem alterações, para auditoria.
@@ -10,16 +12,18 @@ sem alterações, para auditoria.
 |---|---|
 | `processar_lotofacil_todos_uf.py` | Script principal (CLI). |
 | `test_processar_lotofacil.py` | Testes `pytest`. |
+| `requirements.txt` | Dependências Python. |
+| `.github/workflows/tests.yml` | Integração contínua (GitHub Actions). |
 | `entrada/Lotofácil_todos_UF.xlsx` | Cópia da planilha de origem. O script nunca grava nela. |
 | `Lotofácil_todos_UF_tratada.xlsx` | Planilha de saída. |
 | `locais_reconciliados.csv` | Locais reconciliados: UTF-8 com BOM, separador `;`, decimal `,`. |
 
 ## Como rodar
 
-Requisitos: Python 3.11 ou mais recente, com `pandas`, `openpyxl` e `pytest`.
+Requisitos: Python 3.11 ou mais recente, com `pandas`, `openpyxl`, `numpy` e `pytest`.
 
 ```powershell
-python -m pip install pandas openpyxl pytest
+python -m pip install -r requirements.txt
 ```
 
 ```powershell
@@ -190,3 +194,14 @@ ficam registradas nos KPIs e são cobertas pelos testes.
 - nenhum acumulado em `Locais_Reconciliados` nem com `flag_divergencia`;
 - estimativas por UF dentro de `[min_possivel, max_possivel]`;
 - aba `LOTOFÁCIL` idêntica à origem.
+
+## Integração contínua
+
+O workflow `.github/workflows/tests.yml` roda a cada push no `main`, em cada pull
+request, e também pode ser disparado manualmente na aba Actions. Ele executa em Ubuntu
+e Windows, com Python 3.11, 3.12 e 3.13:
+
+1. instala as dependências de `requirements.txt`;
+2. roda `pytest`;
+3. roda o pipeline na planilha de `entrada/`. A etapa falha se as verificações
+   principais não passarem (código de saída 1).
