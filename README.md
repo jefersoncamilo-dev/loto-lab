@@ -1,6 +1,7 @@
 # Lotofácil por UF: tratativa e reconciliação auditável
 
 [![Testes](https://github.com/jefersoncamilo-dev/loto-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/jefersoncamilo-dev/loto-lab/actions/workflows/tests.yml)
+[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
 
 Pipeline em Python que padroniza a planilha `Lotofácil_todos_UF.xlsx` e reconcilia os
 ganhadores de 15 acertos por local e por UF. A aba original `LOTOFÁCIL` é preservada
@@ -14,6 +15,7 @@ sem alterações, para auditoria.
 | `test_processar_lotofacil.py` | Testes `pytest`. |
 | `requirements.txt` | Dependências Python. |
 | `.github/workflows/tests.yml` | Integração contínua (GitHub Actions). |
+| `LICENSE` | Licença MIT. |
 | `entrada/Lotofácil_todos_UF.xlsx` | Cópia da planilha de origem. O script nunca grava nela. |
 | `Lotofácil_todos_UF_tratada.xlsx` | Planilha de saída. |
 | `locais_reconciliados.csv` | Locais reconciliados: UTF-8 com BOM, separador `;`, decimal `,`. |
@@ -205,3 +207,11 @@ e Windows, com Python 3.11, 3.12 e 3.13:
 2. roda `pytest`;
 3. roda o pipeline na planilha de `entrada/`. A etapa falha se as verificações
    principais não passarem (código de saída 1).
+
+## Licença
+
+O código deste repositório é distribuído sob a [licença MIT](LICENSE).
+
+A planilha em `entrada/` reúne resultados públicos da Lotofácil e está no repositório
+apenas para tornar o pipeline reprodutível. A licença MIT cobre o código e a
+documentação deste projeto, não os dados de origem.
